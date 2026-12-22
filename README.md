@@ -5,4 +5,4 @@ An interactive family tree in Montenegrin and English, made from a handwritten f
 - `index.html`: the finished page. Download it and open it in a browser; it works offline.
 - `source/`: the files it is built from. See `source/README.txt`.
 
-Keep this repository private: it holds family names, dates and scans of the notebook.
+Live page: https://lazarpopadic.github.io/parausici/
