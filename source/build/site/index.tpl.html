@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="cnr" data-look="orah" data-script="cyr">
+<head>
+<meta charset="utf-8">
+<title>Paraušići iz Skoka</title>
+<meta name="claude:search" content="Rodoslov bratstva Paraušić (Parušić, Pareušić) iz Skoka u Drobnjaku, od Milovana, rođenog oko 1735, do devete generacije. Porodično stablo u tri izgleda: orah, godovi i sveska, sa biografijama, pričom o selu i stranama rukopisa. Na crnogorskom i engleskom. A family tree of the Paraušić clan of Skok, Montenegro.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:FLAR,wght@100,300..800&amp;family=Golos+Text:wght@400..700&amp;family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&amp;family=Vollkorn:ital,wght@0,400..800;1,400..800&amp;display=swap">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#orah" data-look-home aria-label="Paraušići">/*BRAND*/</a>
+  <nav class="tools">
+    <button type="button" id="bsearch"><span class="lg" data-t="search">Traži ime</span><span class="sm" data-t="searchS">Traži</span></button>
+    <button type="button" id="bstory"><span class="lg" data-t="story">Priča o Skoku</span><span class="sm" data-t="storyS">Priča</span></button>
+    <span class="langs" role="group" data-tl="lang"><button type="button" data-lang="0" lang="cnr">Crnogorski</button><button type="button" data-lang="1" lang="en">English</button></span>
+  </nav>
+</header>
+<main>
+  <section class="view" id="v-orah"><div class="port"><div class="world"></div></div>
+    <p class="legend" id="olegend"></p></section>
+  <section class="view" id="v-godovi" hidden></section>
+  <section class="view" id="v-sveska" hidden></section>
+</main>
+<nav class="looks" data-tl="looks">
+  <button type="button" data-look-btn="orah" data-t="orah" aria-pressed="true">Orah</button>
+  <button type="button" data-look-btn="godovi" data-t="godovi" aria-pressed="false">Godovi</button>
+  <button type="button" data-look-btn="sveska" data-t="sveska" aria-pressed="false">Sveska</button>
+  <button type="button" id="bscript"></button>
+</nav>
+<div class="zoom">
+  <button type="button" id="zwhole" data-t="whole">Cijelo drvo</button>
+  <button type="button" id="zout" data-tl="zout">−</button>
+  <button type="button" id="zin" data-tl="zin">+</button>
+</div>
+
+<aside id="panel" role="dialog" aria-labelledby="pname" hidden>
+  <div id="pscan"></div>
+  <div class="pcol"><div class="pbar"><button type="button" id="pclose" data-t="close">Zatvori</button></div><div id="pbody"></div></div>
+</aside>
+<div id="finder" role="dialog" data-tl="search" hidden>
+  <div class="fbar"><input id="q" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" data-tl="search"><button type="button" id="fclose" data-t="close">Zatvori</button></div>
+  <div id="list"></div>
+</div>
+<div id="story" role="dialog" data-tl="story" hidden>
+  <div class="sbar"><button type="button" id="sclose" data-t="close">Zatvori</button></div>
+  <div class="scol"><nav data-tl="chapters"><ol id="snav"></ol></nav><article id="sbody"></article></div>
+</div>
+<div id="viewer" role="dialog" data-tl="page" hidden>
+  <div class="vbar"><div id="vcap"></div><button type="button" id="vclose" data-t="close">Zatvori</button></div>
+  <div id="vbody"></div>
+  <div class="vnav"><button type="button" id="vprev" data-t="pagePrev">Prethodna strana</button><button type="button" id="vnext" data-t="pageNext">Sljedeća strana</button></div>
+</div>
+<div id="tip" aria-hidden="true" hidden></div>
+<script>
+{
+/*DATA*/
+/*CORE*/
+/*VIEWS*/
+/*START*/
+}
+</script>
+</body>
+</html>
